@@ -1,0 +1,7 @@
+/* できあがりの下のボタン:「画像で保存」(components/DrinkActions.jsx が読み込む)
+   形と色は共通の .ghost(styles/scan.css)を使う */
+.dk-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.res .dk-actions{justify-content:center;margin-top:14px}
+.dk-actions .ghost{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 14px;font-size:13px}
+.hi-body .dk-actions .ghost{flex:1 1 auto;padding:6px 10px;font-size:12px}
+.dk-save:disabled{opacity:.7;cursor:wait}

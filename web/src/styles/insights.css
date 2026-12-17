@@ -1,0 +1,8 @@
+/* みんなの傾向の「これを作る」(表彰台)「作る」(TOP5)ボタン(components/Insights.jsx が読み込む)
+   形と色は共通の .ghost(styles/scan.css)を使い、ここでは小さくするだけ */
+.pd-make{margin:0 0 10px;padding:6px 14px;font-size:12px}
+.in-make{flex:none;padding:5px 12px;font-size:12px}
+/* くわしい集計へのリンク */
+.insights .hi-head .hi-count{margin-left:auto}
+.in-more{font-size:13px;color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(127,214,230,.4)}
+.in-more:hover{border-bottom-color:var(--cyan)}

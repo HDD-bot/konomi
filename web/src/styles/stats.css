@@ -1,0 +1,45 @@
+/* くわしい集計のページ(components/Stats.jsx が読み込む) */
+.stats{margin-top:34px;padding:22px;border-radius:30px;background:rgba(18,24,52,.62);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.stats .hi-head{margin:10px 0 16px}
+.stats .hi-head h2{margin:0;font-size:22px;color:var(--gold)}
+.st-back{display:inline-block;font-size:14px;color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(127,214,230,.4)}
+
+/* 大きな数字 */
+.st-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:14px}
+.st-kpi{padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);min-width:0}
+.st-kpi span{display:block;font-size:12px;opacity:.75}
+.st-kpi b{display:block;margin-top:4px;font-size:32px;line-height:1.1;font-variant-numeric:tabular-nums}
+.st-kpi small{margin-left:3px;font-size:14px;font-weight:400;opacity:.8}
+.st-kpi.st-wide{grid-column:span 2}
+.st-kpi .st-top{font-size:18px;line-height:1.4;color:var(--gold)}
+.st-kpi em{font-style:normal;font-size:13px;opacity:.8}
+
+.st-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.st-full{grid-column:1/-1}
+
+/* 縦の棒グラフ */
+.st-cols{display:flex;align-items:flex-end;gap:4px;height:180px;padding-top:4px}
+.st-col{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;align-items:center}
+.st-col-val{font-size:11px;min-height:14px;opacity:.85;font-variant-numeric:tabular-nums}
+.st-col-bar{flex:1;width:100%;max-width:34px;display:flex;align-items:flex-end;border-bottom:1px solid rgba(255,255,255,.2)}
+.st-col-bar i{display:block;width:100%;border-radius:4px 4px 0 0;background:var(--gold);min-height:0}
+.st-col:hover .st-col-bar i{background:#ffe0a8}
+.st-col-lbl{margin-top:4px;font-size:11px;opacity:.7;white-space:nowrap;min-height:14px}
+
+/* 横の棒グラフ */
+.st-bars{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.st-bars li{display:grid;grid-template-columns:minmax(0,7.5em) minmax(0,1fr) auto;align-items:center;gap:8px;font-size:13px}
+.st-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.st-bar{height:8px;border-radius:4px;background:rgba(255,255,255,.08)}
+.st-bar i{display:block;height:100%;border-radius:4px;background:var(--gold)}
+.st-wide-name li{grid-template-columns:minmax(0,1fr) minmax(0,.8fr) auto}
+.st-bars b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.st-bars small{font-weight:400;opacity:.7}
+.st-zero{opacity:.4}
+
+/* 天気と好み */
+.st-sky{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:13px}
+.st-sky li{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.st-skyname{min-width:6.5em}
+.st-tastes{opacity:.85}
+@media(max-width:720px){.stats{padding:16px}.st-kpi.st-wide{grid-column:1/-1}.st-cols{height:150px}}
